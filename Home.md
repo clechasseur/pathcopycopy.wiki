@@ -6,6 +6,10 @@ Welcome to the Path Copy Copy wiki! Path Copy Copy is a Windows Explorer extensi
 
 ###### _The Path Copy Copy contextual menu items_
 
-## Installing
+This wiki is divided into sections depending on the help topic you're interested in. Please select a topic below:
 
-Installing Path Copy Copy is easy. Simply download the installer for the [latest release](https://github.com/clechasseur/pathcopycopy/releases/latest) and launch it. 
+1. [[Installing]]
+1. [[Usage]]
+1. [[Settings]]
+    * [[Custom commands|Custom Commands]]
+        * [[Expert mode|Custom Commands : Expert Mode]]
