@@ -1,5 +1,3 @@
-# Path Copy Copy documentation
-
 Welcome to the Path Copy Copy wiki! Path Copy Copy is a Windows Explorer extension that adds entries to the contextual menu shown for files and folders, allowing the user to copy the item's name or path in a variety of formats.
 
 If the above description makes no sense to you, you do not need Path Copy Copy. 😃
