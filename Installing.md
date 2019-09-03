@@ -8,6 +8,6 @@ After accepting the free software [license](https://raw.githubusercontent.com/cl
 
 After choosing commands to enable, simply click the **Install** button. The installation should only take a couple of seconds.
 
-After installing, you can access Path Copy Copy by right-clicking on any file or folder in the Windows Explorer. Simple!
+After installing, you can access Path Copy Copy by [[right-clicking on any file or folder in the Windows Explorer|Usage]]. Simple!
 
 _Go back to [[Home]]_
