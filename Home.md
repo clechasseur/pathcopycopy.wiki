@@ -5,7 +5,7 @@ If the above description makes no sense to you, you do not need Path Copy Copy. 
 This wiki is divided into sections depending on the help topic you're interested in. Please select a topic below:
 
 1. [[Installing]]
-    * [[Advanced|Installing : Advanced Options]] (_coming soon_)
+    * [[Advanced|Installing : Advanced Options]] (_coming soon(ish)_)
 1. [[Usage]]
 1. [[Settings]]
     * [[Custom commands|Custom Commands]]
