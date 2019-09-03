@@ -1,1 +1,1 @@
-This page is a stub for a help file to be written later for the Expert Mode for custom commands.
+Version 17.0 of Path Copy Copy will include a new Expert Mode when editing custom commands. Documentation is forthcoming.
