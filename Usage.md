@@ -14,5 +14,3 @@ Using Path Copy Copy is simple. In Windows Explorer, right-click on any file, fo
 The submenu contains more **commands**. Each command is similar to the above, except that instead of copying the path to the clipboard as-is, it will pre-process it. For instance, the default command **Name** will copy just the file or folder name (not its entire path) to the clipboard. The **Parent Folder Path** will copy the full path of the selected item's parent folder.
 
 The very last item in the submenu, **Settings...**, will open the [[Settings]] application that can be used to further customize Path Copy Copy, including adding more commands to the menu.
-
-_Go back to [[Home]]_
