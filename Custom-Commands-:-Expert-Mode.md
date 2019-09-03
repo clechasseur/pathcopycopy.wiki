@@ -1,1 +1,1 @@
-Version 17.0 of Path Copy Copy will include a new Expert Mode when editing custom commands. Documentation is forthcoming.
+TODO
