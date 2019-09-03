@@ -8,7 +8,7 @@ This wiki is divided into sections depending on the help topic you're interested
 1. [[Usage]]
 1. [[Settings]]
     * [[Custom commands|Custom Commands]]
-        * [[Expert mode|Custom Commands : Expert Mode]] (_coming soon_)
+        * [[Expert mode|Custom Commands : Expert Mode]]
 
 ![The Path Copy Copy menu items](https://raw.githubusercontent.com/clechasseur/pathcopycopy/master/screenshots/PCC_ContextMenu_wiki.png)
 
