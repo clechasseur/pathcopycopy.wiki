@@ -1,1 +1,5 @@
-TODO
+Editing [[custom commands|Custom Commands]] in **Expert Mode** unleashes their full potential, at the cost of a more technical user experience. Expert Mode can be used to create custom commands that are impossible to create in Simple Mode.
+
+Behind the scenes, a custom command is built upon a _pipeline_ containing one or more _elements_. To determine how the custom command processes the path, Path Copy Copy will allow each element to act on the path in turn, potentially modifying it. Elements are executed one after the other in the order in which they appear in the pipeline. Whatever path remains after all elements have been called is then copied to the clipboard, or something else.
+
+Some pipeline elements are called _options_ - instead of modifying the path, the change the way the custom command functions, like changing the separator between multiple paths, or launching an executable with the paths instead of copying them to the clipboard.
