@@ -23,4 +23,4 @@ Path Copy Copy ships with various _types_ of pipeline elements that can be used 
 
 ###### _The various types of elements that can be added to the pipeline_
 
-For the most part, element types should be self-explanatory; they correspond to the various choices available in Simple Mode, except they can be freely ordered or repeated (for example, it is possible to perform multiple find/replace operations, something Simple Mode does not support).
+For the most part, element types should be self-explanatory; they correspond to the various choices available in Simple Mode, except they can be freely ordered or repeated (for example, it is possible to perform multiple find/replace operations, something Simple Mode does not support). In case help is needed, hovering over an item in the drop-down menu will display a tooltip explaining what the element type does.
