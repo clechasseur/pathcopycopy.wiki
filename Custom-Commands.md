@@ -10,7 +10,7 @@ A custom command is created in three steps.
 * Next, a custom command must be based on an existing _base command_ (2). This will determine how the file path will be initially computed.
 * Finally, a custom command can further manipulate the path using the **Options** tab (3).
 
-Optionally, it is also possible to edit custom commands in [[Expert Mode|Custom Commands : Expert Mode]] (4).
+Optionally, it is also possible to edit custom commands in **[[Expert Mode|Custom Commands : Expert Mode]]** (4).
 
 ![Available options for a custom command](https://raw.githubusercontent.com/clechasseur/pathcopycopy/master/screenshots/PCC_Settings_CustomCommand_Options_wiki.png)
 
