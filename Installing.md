@@ -2,7 +2,7 @@ Installing Path Copy Copy is easy. First grab the installer for the [latest rele
 
 After accepting the free software [license](https://raw.githubusercontent.com/clechasseur/pathcopycopy/master/LICENSE) and selecting the installation directory, you will be prompted to choose which commands to enable by default. If you are unsure what to pick, the default choice is usually fine; furthermore, it can be changed later.
 
-![Command selection in the Path Copy Copy installer](https://raw.githubusercontent.com/clechasseur/pathcopycopy/master/screenshots/PCC_Install_CommandSelection_wiki.png)
+![Command selection in the Path Copy Copy installer](https://raw.githubusercontent.com/clechasseur/pathcopycopy/default/screenshots/PCC_Install_CommandSelection_wiki.png)
 
 ###### _Selecting which commands to enable by default_
 
