@@ -6,7 +6,7 @@ Some pipeline elements are called _options_ - instead of modifying the path, the
 
 Expert Mode can be accessed via the similarly-labeled button when editing a custom command in Simple Mode (see **[[Custom Commands]]**). Also, editing an existing custom command that is too complex for Simple Mode will automatically open the command in Expert Mode.
 
-![The Expert Mode custom command dialog box](https://raw.githubusercontent.com/clechasseur/pathcopycopy/master/screenshots/PCC_Settings_CustomCommand_ExpertMode_wiki.png)
+![The Expert Mode custom command dialog box](https://raw.githubusercontent.com/clechasseur/pathcopycopy/default/screenshots/PCC_Settings_CustomCommand_ExpertMode_wiki.png)
 
 ###### _The Expert Mode custom command dialog box_
 
@@ -19,7 +19,7 @@ Each element in the Expert Mode dialog box is documented via tooltips; simply ho
 
 Path Copy Copy ships with various _types_ of pipeline elements that can be used in a custom command. They are displayed when the "new element" button is pressed.
 
-![Menu allowing user to add a new element to the pipeline](https://raw.githubusercontent.com/clechasseur/pathcopycopy/master/screenshots/PCC_Settings_CustomCommand_ExpertMode_NewElementMenu_wiki.png)
+![Menu allowing user to add a new element to the pipeline](https://raw.githubusercontent.com/clechasseur/pathcopycopy/default/screenshots/PCC_Settings_CustomCommand_ExpertMode_NewElementMenu_wiki.png)
 
 ###### _The various types of elements that can be added to the pipeline_
 
