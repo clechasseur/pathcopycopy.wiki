@@ -11,6 +11,6 @@ This wiki is divided into sections depending on the help topic you're interested
     * [[Custom commands|Custom Commands]]
         * [[Expert mode|Custom Commands : Expert Mode]]
 
-![The Path Copy Copy menu items](https://raw.githubusercontent.com/clechasseur/pathcopycopy/master/screenshots/PCC_ContextMenu_wiki.png)
+![The Path Copy Copy menu items](https://raw.githubusercontent.com/clechasseur/pathcopycopy/default/screenshots/PCC_ContextMenu_wiki.png)
 
 ###### _The Path Copy Copy contextual menu items_
