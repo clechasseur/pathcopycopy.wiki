@@ -1,13 +1,13 @@
 Using Path Copy Copy is simple. In Windows Explorer, right-click on any file, folder or group of files and to show the contextual menu. In it, you will see two new items.
 
-![Two new contextual menu items added by Path Copy Copy](https://raw.githubusercontent.com/clechasseur/pathcopycopy/master/screenshots/PCC_ContextMenu_TwoItems_wiki.png)
+![Two new contextual menu items added by Path Copy Copy](https://raw.githubusercontent.com/clechasseur/pathcopycopy/default/screenshots/PCC_ContextMenu_TwoItems_wiki.png)
 
 ###### _The items added by Path Copy Copy to the Windows Explorer contextual menu_
 
 * **Copy File/Folder Path** will take the full path of the selected file or folder and copy it to the clipboard. If multiple files and/or folders are selected, their respective paths are copied on multiple lines.
 * **Path Copy** opens a submenu.
 
-![The Path Copy Copy submenu](https://raw.githubusercontent.com/clechasseur/pathcopycopy/master/screenshots/PCC_ContextMenu_Submenu_wiki.png)
+![The Path Copy Copy submenu](https://raw.githubusercontent.com/clechasseur/pathcopycopy/default/screenshots/PCC_ContextMenu_Submenu_wiki.png)
 
 ###### _The Path Copy Copy submenu_
 
