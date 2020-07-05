@@ -2,7 +2,7 @@ Path Copy Copy ships with a **Settings** application that can be used to customi
 
 #### Commands tab
 
-![The Path Copy Copy Settings application's main window](https://raw.githubusercontent.com/clechasseur/pathcopycopy/master/screenshots/PCC_Settings_Commands_Directions_wiki.png)
+![The Path Copy Copy Settings application's main window](https://raw.githubusercontent.com/clechasseur/pathcopycopy/default/screenshots/PCC_Settings_Commands_Directions_wiki.png)
 
 ###### _The various parts of the Settings application when launched_
 
@@ -20,7 +20,7 @@ Path Copy Copy ships with a **Settings** application that can be used to customi
 
 #### Options tab
 
-![The Options tab in the Path Copy Copy Settings application](https://raw.githubusercontent.com/clechasseur/pathcopycopy/master/screenshots/PCC_Settings_Options_wiki.png)
+![The Options tab in the Path Copy Copy Settings application](https://raw.githubusercontent.com/clechasseur/pathcopycopy/default/screenshots/PCC_Settings_Options_wiki.png)
 
 ###### _Switching to the Options tab_
 
